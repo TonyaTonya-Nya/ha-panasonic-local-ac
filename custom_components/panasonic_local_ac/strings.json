@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Panasonic Local AC (TaiSEIA)",
+        "description": "Connect directly to your Taiwan Panasonic AC over local LAN (TCP 57223). No cloud account required.",
+        "data": {
+          "host": "AC IP Address",
+          "port": "Port (default 57223)",
+          "name": "Device Name",
+          "scan_interval": "Polling Interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach the AC on this IP/Port. Check LAN routing and port 57223."
+    },
+    "abort": {
+      "already_configured": "This AC is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Panasonic Local AC Options",
+        "data": {
+          "scan_interval": "Polling Interval (seconds)"
+        }
+      }
+    }
+  }
+}

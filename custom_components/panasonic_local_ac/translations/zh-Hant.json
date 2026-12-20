@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Panasonic 本地空調（TaiSEIA 57223）",
+        "description": "透過區網 TCP 57223 直接連線至台灣 Panasonic 智慧冷氣，完全不經外網或雲端帳號。",
+        "data": {
+          "host": "冷氣區網 IP 位址",
+          "port": "通訊埠（預設 57223）",
+          "name": "裝置名稱",
+          "scan_interval": "輪詢間隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "無法連線至指定的冷氣 IP 與通訊埠，請確認網路路由與 TCP 57223 可達。",
+      "unknown": "發生未預期的錯誤。"
+    },
+    "abort": {
+      "already_configured": "這台冷氣已經設定過了。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Panasonic 本地空調選項",
+        "data": {
+          "scan_interval": "輪詢間隔（秒）"
+        }
+      }
+    }
+  }
+}
