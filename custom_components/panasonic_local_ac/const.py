@@ -70,4 +70,4 @@ INDICATOR_OPTIONS = {
     2: "ECO 燈滅",
 }
 
-PLATFORMS = ["climate", "switch", "select", "sensor", "binary_sensor"]
+PLATFORMS = ["climate", "switch", "select", "sensor", "binary_sensor", "number"]
